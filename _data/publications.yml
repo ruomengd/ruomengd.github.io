@@ -181,10 +181,8 @@ speceval:
   url: https://arxiv.org/pdf/2609.28560
   authors: Qianli Shen, Xiang Li, **Ruomeng Ding**, Yanxi Chen, Daoyuan Chen, Yaliang Li
   tags:
-  - type: preprint
-    label: Preprint
-  - type: workshop
-    label: TAE Workshop @NeurIPS 2026
+  - type: conference
+    label: ICLR 2027
   links:
   - label: Paper
     url: https://arxiv.org/pdf/2609.28560
