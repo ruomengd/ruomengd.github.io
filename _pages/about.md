@@ -134,7 +134,7 @@ I am actively seeking **2027 Spring/Summer internships**. If you have or know of
  -->
 
 # 💻 Experience
-- <img class="intro-logo" style="width: 19px; vertical-align: middle; margin-right: 4px;" src="/images/tongyi.jpeg" alt=""> *2026.05 - 2026.08*, Alibaba Token Foundry (Tongyi Lab).
+- <img class="intro-logo" style="width: 19px; vertical-align: middle; margin-right: 4px;" src="/images/tongyi.jpeg" alt=""> *2026.05 - 2026.08*, Alibaba Token Foundry (formerly Tongyi Lab).
   <!-- - Advised by [Dr. Qianli Shen](https://shenqianli.github.io/) and [Daoyuan Chen](https://yxdyc.github.io/). -->
 - <img class="intro-logo" style="width: 19px; vertical-align: middle; margin-right: 4px;" src="/images/Microsoft.png" alt=""> *2024.05 - 2024.08*, Microsoft Research.
   <!-- - Advised by [Dr. Minghua Ma](https://www.microsoft.com/en-us/research/people/minghuama/) and [Dr. Ze Li](https://scholar.google.com/citations?user=hhGVDJwAAAAJ&hl=en). -->
