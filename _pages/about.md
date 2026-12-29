@@ -39,7 +39,7 @@ I am actively seeking **2027 Spring/Summer internships**. If you have or know of
 
 <div class="news-scroll" markdown="1" role="region" aria-label="News" tabindex="0">
 
-- **[12/2026]** 🎉 [Speculative Evaluation of Stochastic LLMs](https://arxiv.org/pdf/2609.28560) has been accepted at ICLR 2027.
+- **[12/2026]** 🎉 [SpecEval](https://arxiv.org/pdf/2609.28560) has been accepted at ICLR 2027.
 - **[10/2026]** 🚀 New arXiv preprint: *A Unified Arena for LLM Agents across Diverse Eurogame*. [[paper]](https://arxiv.org/pdf/2610.35773) [[code]](https://github.com/fengrui-z/AgentBGA)
 - **[10/2026]** 🚀 New arXiv preprint: *Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study*. [[paper]](https://arxiv.org/pdf/2610.14238) [[code]](https://github.com/datajuicer/agentic-data-engineering/tree/main) [[homepage]](https://datajuicer.github.io/agentic-data-engineering/)
 - **[10/2026]** 🚀 New arXiv preprint: *Welfare-Aware Preference Acquisition for Pluralistic Alignment*. [[paper]](https://arxiv.org/pdf/2610.19035) [[code]](https://github.com/ZDCSlab/Welfare-Aware-Preference-Acquisition)
